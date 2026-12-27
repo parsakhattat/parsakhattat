@@ -1,4 +1,4 @@
-<h1 align="center">Parsa Khattat</h1>
+<h1 align="center">Parsa Khattat Khiabani</h1>
 
 <p align="center">
   <b>Computer Engineering Graduate</b><br>
